@@ -1,6 +1,6 @@
 <div class="dashboard-grid">
     <section class="panel project-panel">
-        <div class="panel-heading"><div><span class="eyebrow">TEAM PROJECT</span><h2><?= esc($project ? $project['project_name'] : 'No project yet') ?></h2></div><a class="text-link" href="<?= site_url('tasks') ?>">View tasks <i class="bi bi-arrow-up-right"></i></a></div>
+        <div class="panel-heading"><div><span class="eyebrow">TEAM PROJECT</span></div><a class="text-link" href="<?= site_url('tasks') ?>">View tasks <i class="bi bi-arrow-up-right"></i></a></div>
         <div class="progress-label"><span>Project progress</span><strong><?= $progress ?>% <small>complete</small></strong></div><div class="progress project-progress" role="progressbar" aria-valuenow="<?= $progress ?>" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:<?= $progress ?>%"></div></div>
         <div class="project-meta"><div><span class="eyebrow">TEAM MEMBERS</span><div class="avatar-stack"><?php foreach (array_slice($members, 0, 5) as $member): ?><span class="avatar" title="<?= esc($member['full_name']) ?>"><?= esc(strtoupper(substr($member['full_name'], 0, 1))) ?></span><?php endforeach ?><span class="member-count"><?= count($members) ?> members</span></div></div><div class="task-count"><?= $completedTasks ?><small> / <?= $totalTasks ?> done</small></div></div>
     </section>

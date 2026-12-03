@@ -19,6 +19,8 @@ $routes->post('logout', 'AuthController::logout', ['filter' => 'auth']);
 
 $routes->group('', ['filter' => 'auth'], static function (RouteCollection $routes) {
     $routes->get('dashboard', 'DashboardController::index');
+    $routes->get('account', 'AccountController::edit');
+    $routes->post('account', 'AccountController::update');
     $routes->get('tasks', 'TaskController::index');
     $routes->get('tasks/create', 'TaskController::create');
     $routes->post('tasks/create', 'TaskController::store');

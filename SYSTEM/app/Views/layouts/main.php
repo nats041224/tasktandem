@@ -17,6 +17,7 @@
         <a class="<?= ($active ?? '') === 'create' ? 'active' : '' ?>" href="<?= site_url('tasks/create') ?>"><i class="bi bi-plus-square"></i> Create task</a>
         <a class="<?= ($active ?? '') === 'tasks' ? 'active' : '' ?>" href="<?= site_url('tasks') ?>"><i class="bi bi-list-task"></i> Task menu</a>
         <a class="<?= ($active ?? '') === 'notifications' ? 'active' : '' ?>" href="<?= site_url('notifications') ?>"><i class="bi bi-bell"></i> Notification</a>
+        <a class="<?= ($active ?? '') === 'account' ? 'active' : '' ?>" href="<?= site_url('account') ?>"><i class="bi bi-person-circle"></i> My account</a>
         <form class="mobile-logout" action="<?= site_url('logout') ?>" method="post"><?= csrf_field() ?><button type="submit" class="side-nav-logout" aria-label="Logout"><i class="bi bi-box-arrow-left"></i></button></form>
     </nav>
     <div class="sidebar-bottom">
